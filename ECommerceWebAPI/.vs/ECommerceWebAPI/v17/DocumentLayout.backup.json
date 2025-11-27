@@ -1,0 +1,567 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\ECommerceWebAPI\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9D2B2464-9894-4590-9870-550BADA2CB81}|..\\EcommerceWebAPI.Managers\\EcommerceWebAPI.Managers.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi.managers\\authmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA5D5E-3CD1-4A33-8B50-55F2CA0122C1}|ECommerceWebAPI.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi\\controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03FA5D5E-3CD1-4A33-8B50-55F2CA0122C1}|ECommerceWebAPI.csproj|solutionrelative:controllers\\authcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F7DEA8F-DE8A-4555-8957-9AEDC5CDBEC4}|..\\EcommerceWebAPI.Models\\EcommerceWebAPI.Models.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi.models\\dtos\\register.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5D55506-D0C8-49B1-96ED-05C109B6CA57}|..\\EcommerceWebAPI.DataAccess\\EcommerceWebAPI.DataAccess.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi.dataaccess\\entities\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D2B2464-9894-4590-9870-550BADA2CB81}|..\\EcommerceWebAPI.Managers\\EcommerceWebAPI.Managers.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi.managers\\ordermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F7DEA8F-DE8A-4555-8957-9AEDC5CDBEC4}|..\\EcommerceWebAPI.Models\\EcommerceWebAPI.Models.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi.models\\dtos\\createorder.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F7DEA8F-DE8A-4555-8957-9AEDC5CDBEC4}|..\\EcommerceWebAPI.Models\\EcommerceWebAPI.Models.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi.models\\dtos\\orderresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F7DEA8F-DE8A-4555-8957-9AEDC5CDBEC4}|..\\EcommerceWebAPI.Models\\EcommerceWebAPI.Models.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi.models\\dtos\\orderitemresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9D2B2464-9894-4590-9870-550BADA2CB81}|..\\EcommerceWebAPI.Managers\\EcommerceWebAPI.Managers.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi.managers\\productmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F7DEA8F-DE8A-4555-8957-9AEDC5CDBEC4}|..\\EcommerceWebAPI.Models\\EcommerceWebAPI.Models.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi.models\\dtos\\productresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA5D5E-3CD1-4A33-8B50-55F2CA0122C1}|ECommerceWebAPI.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03FA5D5E-3CD1-4A33-8B50-55F2CA0122C1}|ECommerceWebAPI.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA5D5E-3CD1-4A33-8B50-55F2CA0122C1}|ECommerceWebAPI.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi\\controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03FA5D5E-3CD1-4A33-8B50-55F2CA0122C1}|ECommerceWebAPI.csproj|solutionrelative:controllers\\ordercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA5D5E-3CD1-4A33-8B50-55F2CA0122C1}|ECommerceWebAPI.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi\\controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03FA5D5E-3CD1-4A33-8B50-55F2CA0122C1}|ECommerceWebAPI.csproj|solutionrelative:controllers\\productcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84F35BC0-42B6-424F-B98F-5DC6DC8A30C6}|..\\EcommerceWebAPI.Services\\EcommerceWebAPI.Services.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi.services\\orderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84F35BC0-42B6-424F-B98F-5DC6DC8A30C6}|..\\EcommerceWebAPI.Services\\EcommerceWebAPI.Services.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi.services\\productservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA5D5E-3CD1-4A33-8B50-55F2CA0122C1}|ECommerceWebAPI.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi\\profiles\\mappingprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03FA5D5E-3CD1-4A33-8B50-55F2CA0122C1}|ECommerceWebAPI.csproj|solutionrelative:profiles\\mappingprofiles.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F7DEA8F-DE8A-4555-8957-9AEDC5CDBEC4}|..\\EcommerceWebAPI.Models\\EcommerceWebAPI.Models.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi.models\\dtos\\authresponse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{84F35BC0-42B6-424F-B98F-5DC6DC8A30C6}|..\\EcommerceWebAPI.Services\\EcommerceWebAPI.Services.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi.services\\authservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0B44BA6-F739-4786-9423-CDD80096984B}|..\\EcommerceWebAPI.Interfaces\\EcommerceWebAPI.Interfaces.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi.interfaces\\iservice\\iauthservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA5D5E-3CD1-4A33-8B50-55F2CA0122C1}|ECommerceWebAPI.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi\\services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{03FA5D5E-3CD1-4A33-8B50-55F2CA0122C1}|ECommerceWebAPI.csproj|solutionrelative:services\\tokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0B44BA6-F739-4786-9423-CDD80096984B}|..\\EcommerceWebAPI.Interfaces\\EcommerceWebAPI.Interfaces.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi.interfaces\\iservice\\itokenservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0B44BA6-F739-4786-9423-CDD80096984B}|..\\EcommerceWebAPI.Interfaces\\EcommerceWebAPI.Interfaces.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi.interfaces\\imanager\\iauthmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{03FA5D5E-3CD1-4A33-8B50-55F2CA0122C1}|ECommerceWebAPI.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{03FA5D5E-3CD1-4A33-8B50-55F2CA0122C1}|ECommerceWebAPI.csproj|solutionrelative:appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0B44BA6-F739-4786-9423-CDD80096984B}|..\\EcommerceWebAPI.Interfaces\\EcommerceWebAPI.Interfaces.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi.interfaces\\iservice\\iproductservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0B44BA6-F739-4786-9423-CDD80096984B}|..\\EcommerceWebAPI.Interfaces\\EcommerceWebAPI.Interfaces.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi.interfaces\\iservice\\iorderservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0B44BA6-F739-4786-9423-CDD80096984B}|..\\EcommerceWebAPI.Interfaces\\EcommerceWebAPI.Interfaces.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi.interfaces\\irepository\\igenericrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0B44BA6-F739-4786-9423-CDD80096984B}|..\\EcommerceWebAPI.Interfaces\\EcommerceWebAPI.Interfaces.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi.interfaces\\imanager\\iproductmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{D0B44BA6-F739-4786-9423-CDD80096984B}|..\\EcommerceWebAPI.Interfaces\\EcommerceWebAPI.Interfaces.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi.interfaces\\imanager\\iordermanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5D55506-D0C8-49B1-96ED-05C109B6CA57}|..\\EcommerceWebAPI.DataAccess\\EcommerceWebAPI.DataAccess.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi.dataaccess\\repositories\\baserepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5D55506-D0C8-49B1-96ED-05C109B6CA57}|..\\EcommerceWebAPI.DataAccess\\EcommerceWebAPI.DataAccess.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi.dataaccess\\entities\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5D55506-D0C8-49B1-96ED-05C109B6CA57}|..\\EcommerceWebAPI.DataAccess\\EcommerceWebAPI.DataAccess.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi.dataaccess\\entities\\orderitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5D55506-D0C8-49B1-96ED-05C109B6CA57}|..\\EcommerceWebAPI.DataAccess\\EcommerceWebAPI.DataAccess.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi.dataaccess\\entities\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C5D55506-D0C8-49B1-96ED-05C109B6CA57}|..\\EcommerceWebAPI.DataAccess\\EcommerceWebAPI.DataAccess.csproj|c:\\users\\gunapatikavya\\desktop\\dotnet\\authentication\\ecommerceidentitydb\\ecommercewebapi.dataaccess\\context\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Register.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Models\\DTOs\\Register.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceWebAPI.Models\\DTOs\\Register.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Models\\DTOs\\Register.cs",
+              "RelativeToolTip": "..\\EcommerceWebAPI.Models\\DTOs\\Register.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:24:06.152Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "OrderResponse.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Models\\DTOs\\OrderResponse.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceWebAPI.Models\\DTOs\\OrderResponse.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Models\\DTOs\\OrderResponse.cs",
+              "RelativeToolTip": "..\\EcommerceWebAPI.Models\\DTOs\\OrderResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:17:11.328Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "CreateOrder.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Models\\DTOs\\CreateOrder.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceWebAPI.Models\\DTOs\\CreateOrder.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Models\\DTOs\\CreateOrder.cs",
+              "RelativeToolTip": "..\\EcommerceWebAPI.Models\\DTOs\\CreateOrder.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:16:57.571Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{34e76e81-ee4a-11d0-ae2e-00a0c90fffc3}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "AuthManager.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Managers\\AuthManager.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceWebAPI.Managers\\AuthManager.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Managers\\AuthManager.cs*",
+              "RelativeToolTip": "..\\EcommerceWebAPI.Managers\\AuthManager.cs*",
+              "ViewState": "AgIAABAAAAAAAAAAAAA5wBwAAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:11:33.574Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "User.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.DataAccess\\Entities\\User.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceWebAPI.DataAccess\\Entities\\User.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.DataAccess\\Entities\\User.cs",
+              "RelativeToolTip": "..\\EcommerceWebAPI.DataAccess\\Entities\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:00:43.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "AuthController.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\ECommerceWebAPI\\Controllers\\AuthController.cs",
+              "RelativeDocumentMoniker": "Controllers\\AuthController.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\ECommerceWebAPI\\Controllers\\AuthController.cs",
+              "RelativeToolTip": "Controllers\\AuthController.cs",
+              "ViewState": "AgIAAA0AAAAAAAAAAAAowBIAAABCAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:32:55.756Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "OrderItemResponse.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Models\\DTOs\\OrderItemResponse.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceWebAPI.Models\\DTOs\\OrderItemResponse.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Models\\DTOs\\OrderItemResponse.cs",
+              "RelativeToolTip": "..\\EcommerceWebAPI.Models\\DTOs\\OrderItemResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:17:04.139Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ProductResponse.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Models\\DTOs\\ProductResponse.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceWebAPI.Models\\DTOs\\ProductResponse.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Models\\DTOs\\ProductResponse.cs",
+              "RelativeToolTip": "..\\EcommerceWebAPI.Models\\DTOs\\ProductResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:16:21.731Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "OrderService.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Services\\OrderService.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceWebAPI.Services\\OrderService.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Services\\OrderService.cs",
+              "RelativeToolTip": "..\\EcommerceWebAPI.Services\\OrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:06:44.259Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "OrderManager.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Managers\\OrderManager.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceWebAPI.Managers\\OrderManager.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Managers\\OrderManager.cs",
+              "RelativeToolTip": "..\\EcommerceWebAPI.Managers\\OrderManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAHEAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:53:53.284Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "ProductController.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\ECommerceWebAPI\\Controllers\\ProductController.cs",
+              "RelativeDocumentMoniker": "Controllers\\ProductController.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\ECommerceWebAPI\\Controllers\\ProductController.cs",
+              "RelativeToolTip": "Controllers\\ProductController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:09:31.278Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ProductService.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Services\\ProductService.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceWebAPI.Services\\ProductService.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Services\\ProductService.cs",
+              "RelativeToolTip": "..\\EcommerceWebAPI.Services\\ProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:50:28.402Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ProductManager.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Managers\\ProductManager.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceWebAPI.Managers\\ProductManager.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Managers\\ProductManager.cs",
+              "RelativeToolTip": "..\\EcommerceWebAPI.Managers\\ProductManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACkAAABwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:39:55.215Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "OrderController.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\ECommerceWebAPI\\Controllers\\OrderController.cs",
+              "RelativeDocumentMoniker": "Controllers\\OrderController.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\ECommerceWebAPI\\Controllers\\OrderController.cs",
+              "RelativeToolTip": "Controllers\\OrderController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADMAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T10:10:11.319Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\ECommerceWebAPI\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\ECommerceWebAPI\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAACkAAAAAAAAAAAAvwDEAAAA3AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T08:54:25.113Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "MappingProfiles.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\ECommerceWebAPI\\Profiles\\MappingProfiles.cs",
+              "RelativeDocumentMoniker": "Profiles\\MappingProfiles.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\ECommerceWebAPI\\Profiles\\MappingProfiles.cs",
+              "RelativeToolTip": "Profiles\\MappingProfiles.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:42:06.276Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AuthService.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Services\\AuthService.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceWebAPI.Services\\AuthService.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Services\\AuthService.cs",
+              "RelativeToolTip": "..\\EcommerceWebAPI.Services\\AuthService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:33:49.308Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AuthResponse.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Models\\DTOs\\AuthResponse.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceWebAPI.Models\\DTOs\\AuthResponse.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Models\\DTOs\\AuthResponse.cs",
+              "RelativeToolTip": "..\\EcommerceWebAPI.Models\\DTOs\\AuthResponse.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAA5AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:29:36.117Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "IAuthService.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Interfaces\\IService\\IAuthService.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceWebAPI.Interfaces\\IService\\IAuthService.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Interfaces\\IService\\IAuthService.cs",
+              "RelativeToolTip": "..\\EcommerceWebAPI.Interfaces\\IService\\IAuthService.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:10:58.716Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "TokenService.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\ECommerceWebAPI\\Services\\TokenService.cs",
+              "RelativeDocumentMoniker": "Services\\TokenService.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\ECommerceWebAPI\\Services\\TokenService.cs",
+              "RelativeToolTip": "Services\\TokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:26:13.813Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "ITokenService.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Interfaces\\IService\\ITokenService.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceWebAPI.Interfaces\\IService\\ITokenService.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Interfaces\\IService\\ITokenService.cs",
+              "RelativeToolTip": "..\\EcommerceWebAPI.Interfaces\\IService\\ITokenService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:26:39.18Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\ECommerceWebAPI\\appsettings.json",
+              "RelativeDocumentMoniker": "appsettings.json",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\ECommerceWebAPI\\appsettings.json",
+              "RelativeToolTip": "appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAADAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-27T08:54:16.323Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "IAuthManager.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Interfaces\\IManager\\IAuthManager.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceWebAPI.Interfaces\\IManager\\IAuthManager.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Interfaces\\IManager\\IAuthManager.cs",
+              "RelativeToolTip": "..\\EcommerceWebAPI.Interfaces\\IManager\\IAuthManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:10:42.221Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "IProductService.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Interfaces\\IService\\IProductService.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceWebAPI.Interfaces\\IService\\IProductService.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Interfaces\\IService\\IProductService.cs",
+              "RelativeToolTip": "..\\EcommerceWebAPI.Interfaces\\IService\\IProductService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:11:01.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "IOrderService.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Interfaces\\IService\\IOrderService.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceWebAPI.Interfaces\\IService\\IOrderService.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Interfaces\\IService\\IOrderService.cs",
+              "RelativeToolTip": "..\\EcommerceWebAPI.Interfaces\\IService\\IOrderService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:11:00.195Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "IProductManager.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Interfaces\\IManager\\IProductManager.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceWebAPI.Interfaces\\IManager\\IProductManager.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Interfaces\\IManager\\IProductManager.cs",
+              "RelativeToolTip": "..\\EcommerceWebAPI.Interfaces\\IManager\\IProductManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:10:54.08Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "IOrderManager.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Interfaces\\IManager\\IOrderManager.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceWebAPI.Interfaces\\IManager\\IOrderManager.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Interfaces\\IManager\\IOrderManager.cs",
+              "RelativeToolTip": "..\\EcommerceWebAPI.Interfaces\\IManager\\IOrderManager.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:10:51.497Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "BaseRepository.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.DataAccess\\Repositories\\BaseRepository.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceWebAPI.DataAccess\\Repositories\\BaseRepository.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.DataAccess\\Repositories\\BaseRepository.cs",
+              "RelativeToolTip": "..\\EcommerceWebAPI.DataAccess\\Repositories\\BaseRepository.cs",
+              "ViewState": "AgIAACUAAAAAAAAAAAAxwAYAAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:09:20.493Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "IGenericRepository.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Interfaces\\IRepository\\IGenericRepository.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceWebAPI.Interfaces\\IRepository\\IGenericRepository.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.Interfaces\\IRepository\\IGenericRepository.cs",
+              "RelativeToolTip": "..\\EcommerceWebAPI.Interfaces\\IRepository\\IGenericRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:09:17.141Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.DataAccess\\Entities\\Product.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceWebAPI.DataAccess\\Entities\\Product.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.DataAccess\\Entities\\Product.cs",
+              "RelativeToolTip": "..\\EcommerceWebAPI.DataAccess\\Entities\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:00:41.774Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.DataAccess\\Entities\\OrderItem.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceWebAPI.DataAccess\\Entities\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.DataAccess\\Entities\\OrderItem.cs",
+              "RelativeToolTip": "..\\EcommerceWebAPI.DataAccess\\Entities\\OrderItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:00:39.917Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.DataAccess\\Entities\\Order.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceWebAPI.DataAccess\\Entities\\Order.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.DataAccess\\Entities\\Order.cs",
+              "RelativeToolTip": "..\\EcommerceWebAPI.DataAccess\\Entities\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T09:00:37.27Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 32,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.DataAccess\\Context\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "..\\EcommerceWebAPI.DataAccess\\Context\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\GunapatiKavya\\Desktop\\DotNet\\Authentication\\ECommerceIdentityDb\\EcommerceWebAPI.DataAccess\\Context\\AppDbContext.cs",
+              "RelativeToolTip": "..\\EcommerceWebAPI.DataAccess\\Context\\AppDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T08:56:17.518Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
